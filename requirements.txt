@@ -1,0 +1,9 @@
+gradio
+langchain
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+langchain-nvidia-ai-endpoints
+chromadb
+sentence-transformers
+pymupdf
